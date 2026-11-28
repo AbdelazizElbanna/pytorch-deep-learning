@@ -72,3 +72,8 @@ runs/
 .Trashes
 ehthumbs.db
 Thumbs.db
+
+# Data
+*.csv
+*.xlsx
+*/data/*
